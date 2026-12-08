@@ -1,4 +1,4 @@
-/*package com.CodinGodfather.Scheduler.Entity;
+package com.CodinGodfather.Scheduler.Entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
@@ -70,4 +70,4 @@ public class WorkerEntity {
     public void setUpdatedAt(LocalDateTime updatedAt) {
         this.updatedAt = updatedAt;
     }
-}*/
+}
